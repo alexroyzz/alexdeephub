@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+
+# Next.js build output
+/.next
+/out
+/.vercel
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local tooling / logs
+*.log
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Generated type artifacts
+/.next/types
+/.next/dev/types
