@@ -1,3 +1,5 @@
+import path from "node:path";
+
 const isProd = process.env.NODE_ENV === "production";
 
 const contentSecurityPolicy = [
@@ -40,6 +42,10 @@ const securityHeaders = [
 const nextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  webpack(config) {
+    config.resolve.alias["@"] = path.resolve(process.cwd(), "src");
+    return config;
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
